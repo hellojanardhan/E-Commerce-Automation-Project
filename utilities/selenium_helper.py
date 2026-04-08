@@ -54,3 +54,4 @@ class SeleniumHelper:
 
     def get_title(self):
         return self.driver.title
+    
